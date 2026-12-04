@@ -1,0 +1,179 @@
+{
+  "mode": "ecommerce",
+  "demoBadge": true,
+  "demoUrl": "https://www.sebastianjimenez.cl/#demos",
+  "demoBadgeText": "Demo en vivo · así se vería una web de este rubro. Quiero una para mi negocio →",
+  "contact": {
+    "whatsapp": "56951134778",
+    "address": "Viña del Mar (demo, sin número de calle)",
+    "hours": "Lunes a sábado de 11:00 a 20:00"
+  },
+  "deliveryZones": [
+    {
+      "name": "Retiro en tienda",
+      "cost": 0
+    },
+    {
+      "name": "Reñaca / Jardín del Mar",
+      "cost": 2500
+    },
+    {
+      "name": "Viña del Mar",
+      "cost": 3500
+    },
+    {
+      "name": "Concón / Mantagua",
+      "cost": 4000
+    }
+  ],
+  "brand": {
+    "name": "Lumen Boutique",
+    "tagline": "Ropa de temporada · Viña del Mar",
+    "city": "Viña del Mar"
+  },
+  "seo": {
+    "title": "Lumen Boutique | Ropa de temporada en Viña del Mar",
+    "description": "Prendas seleccionadas de temporada. Pedido por WhatsApp, retiro en tienda o despacho en Viña, Reñaca y Concón."
+  },
+  "theme": {
+    "primary": "#2a2430",
+    "accent": "#c46b7a",
+    "background": "#faf7f5",
+    "text": "#2a2430"
+  },
+  "announcements": [
+    "NUEVA TEMPORADA EN TIENDA",
+    "RETIRO O DESPACHO EN LA ZONA",
+    "CAMBIOS DENTRO DE 10 DÍAS"
+  ],
+  "hero": {
+    "kicker": "Boutique en Viña del Mar",
+    "title": "Prendas que se piden sin filas en el probador.",
+    "subtitle": "Ves la tela, la talla y el precio, armas el carrito y el pedido sale por WhatsApp. Ideal para cerrar la venta aunque la tienda esté con poca gente.",
+    "image": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1600&q=80",
+    "ctaPrimary": "Ver la temporada"
+  },
+  "trustBadges": [
+    {
+      "title": "Pedido por WhatsApp",
+      "desc": "Talla y color se confirman altiro"
+    },
+    {
+      "title": "Retiro o despacho",
+      "desc": "Viña, Reñaca y Concón"
+    },
+    {
+      "title": "Cambios 10 días",
+      "desc": "Con etiqueta y sin uso"
+    },
+    {
+      "title": "Temporada curada",
+      "desc": "Pocas prendas, bien elegidas"
+    }
+  ],
+  "catalogTitle": "Temporada",
+  "liveStatus": "Stock de tienda · se confirma talla por WhatsApp",
+  "products": [
+    {
+      "id": 1,
+      "category": "Superior",
+      "name": "Blusa de lino",
+      "unit": "Tallas S a L",
+      "price": 24900,
+      "badge": "Nuevo",
+      "img": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=800&q=80",
+      "desc": "Lino lavado, corte recto."
+    },
+    {
+      "id": 2,
+      "category": "Superior",
+      "name": "Polera oversize",
+      "unit": "Algodón",
+      "price": 16900,
+      "badge": "",
+      "img": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80",
+      "desc": "Caída ancha, tres colores."
+    },
+    {
+      "id": 3,
+      "category": "Inferior",
+      "name": "Pantalón sastre",
+      "unit": "Tallas S a L",
+      "price": 32900,
+      "badge": "Más vendido",
+      "img": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=800&q=80",
+      "desc": "Tiro medio, tela con caída."
+    },
+    {
+      "id": 4,
+      "category": "Inferior",
+      "name": "Jean wide leg",
+      "unit": "Tallas 36 a 44",
+      "price": 29900,
+      "badge": "",
+      "img": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=800&q=80",
+      "desc": "Denim rígido, corte ancho."
+    },
+    {
+      "id": 5,
+      "category": "Abrigos",
+      "name": "Chaqueta liviana",
+      "unit": "Tallas S a L",
+      "price": 39900,
+      "badge": "",
+      "img": "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=800&q=80",
+      "desc": "Para viento de la costa, sin bulto."
+    },
+    {
+      "id": 6,
+      "category": "Accesorios",
+      "name": "Pañuelo de seda",
+      "unit": "70 x 70 cm",
+      "price": 14900,
+      "badge": "",
+      "img": "https://images.unsplash.com/photo-1601924994987-69e26d50dc26?auto=format&fit=crop&w=800&q=80",
+      "desc": "Estampa de temporada."
+    }
+  ],
+  "upsells": [
+    {
+      "id": 81,
+      "name": "Cinturón fino",
+      "price": 9900,
+      "img": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=200&q=80"
+    },
+    {
+      "id": 82,
+      "name": "Bolso tote",
+      "price": 18900,
+      "img": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=200&q=80"
+    }
+  ],
+  "b2b": {
+    "navLabel": "Looks",
+    "kicker": "Armar el look",
+    "title": "Te armamos el look y lo confirmas por chat.",
+    "description": "Eliges dos o tres prendas, preguntamos talla y te decimos qué combina antes de cerrar.",
+    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=80",
+    "items": [
+      {
+        "title": "Look de oficina",
+        "desc": "Sastre + blusa + accesorio."
+      },
+      {
+        "title": "Look de fin de semana",
+        "desc": "Jean + polera + chaqueta."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "¿Cómo elijo talla?",
+      "a": "En el WhatsApp del pedido te preguntamos talla y, si hace falta, medidas. No se despacha hasta confirmarla."
+    },
+    {
+      "q": "¿Hay cambios?",
+      "a": "Sí, 10 días con etiqueta y sin uso."
+    }
+  ]
+}
